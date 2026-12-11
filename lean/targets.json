@@ -9,5 +9,40 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-011537-9240-AlborsBadScienceTwoRowOptimality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a real matrix $A$ with two rows and $n$ columns, define\n\n$$\\beta(A)=2^{-n}\\sum_{x\\in\\{-1,1\\}^n}\\max_{i\\in\\{1,2\\}}\\left|(Ax)_i\\right|.$$\n\nFor each integer $n\\geq 2$, consider the following matrix.\n\n$$B_n=\\frac{1}{\\sqrt{2}}\\begin{bmatrix}H_2&0_{2\\times(n-2)}\\end{bmatrix},\\qquad H_2=\\begin{bmatrix}1&1\\\\1&-1\\end{bmatrix}.$$\n\nShow that $B_n$ has unit Euclidean rows and that every real matrix $A$ of the same shape with unit Euclidean rows satisfies\n\n$$\\beta(A)\\leq \\beta(B_n).$$\n\nThe displayed matrix has objective value $\\sqrt{2}$.",
+          "title": "Optimality of the two-row bad science matrix",
+          "value": "The conjecture specifies a sharp extremum for two rows at every admissible column count. The second-moment calculation in the paper gives an elementary upper bound, which the displayed matrix attains."
+        },
+        "zh": {
+          "statement": "对有两行、$n$ 列的实矩阵 $A$，定义\n\n$$\\beta(A)=2^{-n}\\sum_{x\\in\\{-1,1\\}^n}\\max_{i\\in\\{1,2\\}}\\left|(Ax)_i\\right|.$$\n\n对每个整数 $n\\geq 2$，考虑如下矩阵。\n\n$$B_n=\\frac{1}{\\sqrt{2}}\\begin{bmatrix}H_2&0_{2\\times(n-2)}\\end{bmatrix},\\qquad H_2=\\begin{bmatrix}1&1\\\\1&-1\\end{bmatrix}.$$\n\n证明 $B_n$ 的每一行的欧氏范数均为一，且对每个同尺寸、每行欧氏范数均为一的实矩阵 $A$，都有\n\n$$\\beta(A)\\leq \\beta(B_n).$$\n\n所展示矩阵的目标值为 $\\sqrt{2}$。",
+          "title": "两行坏科学矩阵的最优性",
+          "value": "这条猜想给出每个允许列数下两行矩阵的精确最优值。论文的二阶矩计算给出一个初等上界，而所展示的矩阵达到该上界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alex Albors",
+          "Hisham Bhatti",
+          "Lukshya Ganjoo",
+          "Raymond Guo",
+          "Dmitriy Kunisky",
+          "Rohan Mukherjee",
+          "Alicia Stepin",
+          "Tony Zeng"
+        ],
+        "locator": "Conjecture 1 in the Wide Matrices section on page 7 of the second arXiv version, with the objective defined in the introduction on page 1.",
+        "path": "README.md",
+        "prior_credit": "Albors and coauthors pose the conjecture and display the candidate. The introduction credits Stefan Steinerberger with the original square-matrix problem.",
+        "revision": "0f16ebb6ea110034e5e04961196f085626b597c1",
+        "sha256": "eca98615c802235713701ec6cf74c8497cd187d49ea66ed6e2cd8808a8608efd"
+      },
+      "state": "preparing",
+      "target_digest": "17c4f9c3e7390053657af0c0ae92670030a4164ef82b58a0472a2853ec7aef2a"
+    }
+  }
 }
