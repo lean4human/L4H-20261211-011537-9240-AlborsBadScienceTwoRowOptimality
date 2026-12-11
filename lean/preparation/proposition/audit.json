@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Exactly two columns are included, giving the scaled two-by-two block in Corollary 2 with no zero padding.",
+      "clause": "column-domain",
+      "conclusion": "For each permitted column count the remaining conjunction requires an admissible candidate and its optimality among matrices of that shape.",
+      "definitions": "Matrix dimensions are finite cardinalities, so the integer column counts at least two are represented exactly by natural numbers satisfying the lower bound.",
+      "dependencies": "The finite type Fin n supplies the column indices, and the comparison with two ensures that the first two indices exist.",
+      "hypotheses": "The lower bound ensures that both distinguished columns in the displayed candidate exist, as required by the source matrix.",
+      "nonvacuity": "The range contains two and every larger natural number. The candidate in the source is defined for all of these values.",
+      "quantifiers": "The universal quantifier ranges over every natural column count at least two, matching the integer parameter for which the displayed two-column block is defined.",
+      "scope_and_credit": "Albors and the seven coauthors explicitly propose an optimal two-by-n matrix in Conjecture 1 on page seven of the fixed second arXiv version.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At two columns each row sum has two terms. At every larger dimension each sum includes the full column count of terms, including zeros.",
+      "clause": "unit-real-rows",
+      "conclusion": "The predicate specifies candidate admissibility and the hypothesis on each competitor in the final optimality inequality.",
+      "definitions": "The square of the Euclidean length of a real row is the sum of its squared entries. Equality of this sum to one expresses unit Euclidean length.",
+      "dependencies": "The predicate uses real arithmetic and finite summation over all columns. The finite index convention accounts for the source one-based indices.",
+      "hypotheses": "The source normalizes each row independently to unit Euclidean length. The finite sum imposes exactly that condition on each row, without orthogonality.",
+      "nonvacuity": "The displayed candidate has two entries of absolute value one over the square root of two in every row and all remaining entries zero, so the condition is attainable.",
+      "quantifiers": "For each real matrix of the chosen shape, the row condition is universal over both row indices and the sum includes every available column.",
+      "scope_and_credit": "The introduction on page one defines unit Euclidean rows and the rectangular setting. Section 2.4 specializes that setting to two rows.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At two columns there are four sign vectors. Each larger column count still gives two independent choices per coordinate, counted exactly once each.",
+      "clause": "uniform-sign-objective",
+      "conclusion": "The reciprocal real power of two gives the uniform arithmetic mean of the infinity norms, matching the objective in the introduction and Conjecture 1.",
+      "definitions": "The Boolean-to-sign map sends true to positive one and false to negative one and is bijective on the sign cube. The maximum of absolute row products is the infinity norm.",
+      "dependencies": "The definition uses real matrix entries, finite sums, absolute values and the maximum of two reals. The exact enumeration implements the uniform probability description.",
+      "hypotheses": "The objective is defined for arbitrary real two-row matrices for the chosen column count. The unit-row hypothesis is applied separately to feasible matrices.",
+      "nonvacuity": "The Boolean function type has elements for every permitted column count, all sums are finite, and the real averaging denominator is positive.",
+      "quantifiers": "The sum runs over every Boolean function on the full column type. Each row product sums over every column, and the maximum uses precisely the two rows.",
+      "scope_and_credit": "Page one of the source defines the sign-cube average and explicitly extends it to rectangular matrices. The two-row case uses that extension.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the minimum column count there are no subsequent columns. At any larger count all subsequent columns have zero entries.",
+      "clause": "displayed-padded-matrix",
+      "conclusion": "The entry function defines precisely the scaled two-by-two Hadamard block followed by zero columns displayed in the source.",
+      "definitions": "The first column has two positive entries, the second has a positive entry followed by a negative entry, and every later column vanishes. The two initial columns have magnitude equal to the reciprocal square root of two.",
+      "dependencies": "The real square root fixes the positive scaling and finite indices are tested against zero and one. The candidate is explicitly defined.",
+      "hypotheses": "The condition on the column count guarantees both distinguished columns. All other indices correspond to the zero block of width given by the column count minus two.",
+      "nonvacuity": "The square root of two is positive and the prescribed entries exist for every permitted pair of row and column indices. Their row lengths are one.",
+      "quantifiers": "For each admissible column count the function specifies every entry of the two-row candidate as a function of its row and column indices.",
+      "scope_and_credit": "The signs and the scaling reproduce the matrix displayed immediately after the Conjecture 1 heading on page seven.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The result includes the two-column square case handled by Corollary 2 and every higher column count. Zero padding leaves the two candidate row products unchanged.",
+      "clause": "global-optimality",
+      "conclusion": "The inequality points from the objective of the arbitrary competitor to the objective of the displayed candidate. Together with candidate admissibility it expresses an attained global maximum, allowing ties.",
+      "definitions": "The admissibility and comparison both use the local unitRows and beta definitions. The manuscript describes the value of the fixed candidate as the square root of two, as determined by these explicit definitions.",
+      "dependencies": "Both sides use the same finite average and the same column count. The target consists of the mathematical definitions and the required comparison, with the candidate fixed.",
+      "hypotheses": "The competitor is arbitrary with real entries, two rows each of Euclidean length one and an arbitrary permitted column count. The source imposes no independence or orthogonality of rows.",
+      "nonvacuity": "Candidate admissibility is an explicit conjunct and provides a feasible matrix. The stated objective value follows from the fixed entries and uniform averaging, so the complete original optimality request is represented.",
+      "quantifiers": "For every column count in the outer quantifier, the candidate must obey the row condition and every real matrix of that shape satisfying the same condition must obey the inequality.",
+      "scope_and_credit": "This is the positive direction of Conjecture 1 by the eight source authors. The fixed five-by-five theorem settles the separate Section 1.4 question, with a different candidate and feasible shape.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5fef7be079383c0afd67a39cef8639105b702284f2b0853e81685c5f79f41b54",
+  "repository": "lean4human/L4H-20261211-011537-9240-AlborsBadScienceTwoRowOptimality",
+  "reviewer_operation": "site-review-nFXvdblgBXNlVOpfk4rP6FO4kVpc-N_lJpMuPfc31PA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed source is the second arXiv version of On the Structure of Bad Science Matrices, dated January 20, 2025. Its introduction on page one defines the objective for unit-row real matrices and explicitly extends it to rectangular matrices. Section 2.4 on page seven poses Conjecture 1 with the first two columns displayed and all later entries zero. The frozen manuscript and target preserve the complete real matrix domain, the arbitrary admissible column count, the row normalization, the uniform sign-cube objective, the candidate entries, its admissibility and the positive universal optimality conclusion. The explanatory candidate value is determined by its explicit definition and the objective. The source requests an optimal matrix, allowing ties. The two-column case is included even though the source already proves that square case in Corollary 2. The fixed five-dimensional proof in the supplied dossier concerns the separate question in Section 1.4.",
+  "source_digest": "eca98615c802235713701ec6cf74c8497cd187d49ea66ed6e2cd8808a8608efd",
+  "target_id": "proposition"
+}
