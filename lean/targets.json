@@ -24,6 +24,30 @@
           "value": "这条猜想给出每个允许列数下两行矩阵的精确最优值。论文的二阶矩计算给出一个初等上界，而所展示的矩阵达到该上界。"
         }
       },
+      "review": {
+        "boundary_cases": "Exactly two columns gives the scaled Hadamard matrix in Corollary 2 with no padding. Greater column counts append zeros. The explicit candidate and comparison are defined for every permitted count.",
+        "correspondence": {
+          "conclusion": "The candidate has unit Euclidean rows and every admissible competitor has objective value at most its value. Candidate admissibility and the universal comparison express an attained maximum.",
+          "correspondence": "The source row and column numbers are represented by zero-based finite indices. The Boolean sign encoding enumerates all sign vectors once. The displayed scaled matrix is realized entry by entry, with the same direction of optimality.",
+          "definitions": "The introduction defines the bad science functional as a uniformly weighted average of the infinity norm over all sign vectors. The frozen Lean definition expands both row products and takes their maximum absolute value.",
+          "hypotheses": "The matrix entries are real, the column count is at least two, and each row has Euclidean length one. The frozen target quantifies over all matrices satisfying precisely these restrictions.",
+          "reviewer": "site-review-nFXvdblgBXNlVOpfk4rP6FO4kVpc-N_lJpMuPfc31PA",
+          "scope": "The reviewed statement is the independent arbitrary-column two-row conjecture on page seven. Sections 1.4 and 2.2 ask about separate five-dimensional and eight-dimensional square matrices.",
+          "source_statement": "Page seven, Section 2.4, Conjecture 1 in arXiv version two asserts that the displayed real two-row matrix is optimal. The preceding passage describes the question as unproved in that version."
+        },
+        "dependencies": "The frozen file imports Mathlib and uses real arithmetic, finite matrices, finite sums, absolute values and the real square root. Its proposition is defined directly from these operations.",
+        "domains": "All column counts are natural numbers at least two, the entries and objective values are real, and the row and column domains are finite. The sign cube is represented by the complete finite function type with Boolean values.",
+        "evidence": {
+          "audit_sha256": "1d98d4aadc678ac6aa5ccf7844f0ccfb29e1a0284b0378b99c28c94417b7c551",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5fef7be079383c0afd67a39cef8639105b702284f2b0853e81685c5f79f41b54"
+        },
+        "nonvacuity": "The candidate has two entries of absolute magnitude equal to the reciprocal square root of two in each row, with zero entries elsewhere. Its row lengths are one, so feasible matrices exist at each allowed count.",
+        "preparer": "site-publication-0f16ebb6ea110034e5e04961196f085626b597c1",
+        "reviewer": "site-review-nFXvdblgBXNlVOpfk4rP6FO4kVpc-N_lJpMuPfc31PA",
+        "source_sha256": "eca98615c802235713701ec6cf74c8497cd187d49ea66ed6e2cd8808a8608efd",
+        "target_digest": "17c4f9c3e7390053657af0c0ae92670030a4164ef82b58a0472a2853ec7aef2a"
+      },
       "source": {
         "authors": [
           "Alex Albors",
@@ -41,7 +65,7 @@
         "revision": "0f16ebb6ea110034e5e04961196f085626b597c1",
         "sha256": "eca98615c802235713701ec6cf74c8497cd187d49ea66ed6e2cd8808a8608efd"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "17c4f9c3e7390053657af0c0ae92670030a4164ef82b58a0472a2853ec7aef2a"
     }
   }
